@@ -5,3 +5,6 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+
+overrides:
+  'htmlparser2>domutils': 4.1.2

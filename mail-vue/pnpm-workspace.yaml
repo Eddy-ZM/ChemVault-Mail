@@ -10,4 +10,9 @@ allowBuilds:
 
 overrides:
   esbuild: 0.28.1
-  serialize-javascript: 7.0.5
+  serialize-javascript: 7.1.6
+  'workbox-build>glob': 13.0.7
+  'minimatch@^9': 11.0.22
+  'minimatch@^10': 11.0.22
+  'tar@^7': 8.2.0
+  'semver@^7': 7.8.6
