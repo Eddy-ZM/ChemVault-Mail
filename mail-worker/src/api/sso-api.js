@@ -12,8 +12,6 @@ const USER_CENTER_CALLBACK_PATH = '/api/auth/sso/mail/callback';
 const DEFAULT_USER_CENTER_ORIGIN = 'https://user.chemvault.science';
 const ALLOWED_RETURN_HOSTS = new Set([
 	'user.chemvault.science',
-	'app.chemvault.science',
-	'extract.chemvault.science',
 	'file.chemvault.science',
 	'files.chemvault.science',
 	'docs.chemvault.science',
@@ -26,7 +24,6 @@ const ALLOWED_LOCAL_RETURN_HOSTS = new Set(['localhost', '127.0.0.1']);
 const ALLOWED_PAGES_PREVIEW_SUFFIXES = [
 	'.chemvault-files.pages.dev',
 	'.chemvault-user.pages.dev',
-	'.chemvault-app.pages.dev',
 	'.chemvault-docs.pages.dev'
 ];
 

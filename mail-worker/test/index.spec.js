@@ -25,6 +25,19 @@ describe('ChemVault Mail worker', () => {
 		await expectMailAppShell(response);
 	});
 
+	it.each([
+		'https://app.chemvault.science/documents',
+		'https://extract.chemvault.science/',
+		'https://chemvault-app.pages.dev/',
+		'https://preview.chemvault-app.pages.dev/'
+	])('falls back to the dashboard for a retired Mail SSO destination %s', async (target) => {
+		const response = await SELF.fetch('http://example.com/api/sso/chemvault-user/authorize?return_to=' + encodeURIComponent(target));
+		expect(response.status).toBe(200);
+		const html = await response.text();
+		expect(html).toContain('"returnTo":"/dashboard"');
+		expect(html).not.toContain(target);
+	});
+
 	it('preserves ChemVault SSO parameters when Mail login is required', async () => {
 		const response = await SELF.fetch(
 			'http://example.com/api/sso/chemvault-user/authorize?redirect_uri=https%3A%2F%2Fuser.chemvault.science%2Fapi%2Fauth%2Fsso%2Fmail%2Fcallback&return_to=https%3A%2F%2Ffile.chemvault.science%2F%3Fproject%3Dspectra'

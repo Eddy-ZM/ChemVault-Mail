@@ -12,17 +12,6 @@ const CHEMVAULT_PRODUCTS = [
     pageSuffixes: ['.chemvault-files.pages.dev']
   },
   {
-    key: 'app',
-    visual: 'app',
-    icon: 'solar:widget-5-bold-duotone',
-    productName: 'ChemVault App',
-    zhProductName: 'ChemVault App',
-    sessionDescription: 'Continuing app sign-in',
-    zhSessionDescription: '正在继续应用登录',
-    hosts: ['app.chemvault.science'],
-    pageSuffixes: ['.chemvault-app.pages.dev']
-  },
-  {
     key: 'docs',
     visual: 'docs',
     icon: 'solar:document-text-bold-duotone',
